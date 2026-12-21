@@ -3,7 +3,7 @@ layout: page
 title: The 2024 Riots of Merseyside
 description: Tracing the path from online activity to offline mobilisation
 img: assets/img/projects/riots_network_full.png
-importance: 2
+importance: 3
 category: policy
 related_publications: "vergani2026ukriots"
 

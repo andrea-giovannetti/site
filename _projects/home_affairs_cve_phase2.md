@@ -3,7 +3,7 @@ layout: page
 title: Home Affairs - Countering Violent Extremism (Phase 2)
 description: Network dynamics of online hate in post-7 October Australia
 img: assets/img/projects/cve_network_post7oct.png
-importance: 3
+importance: 4
 category: policy
 related_publications: "giovannetti2025dro"
 
