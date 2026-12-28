@@ -4,7 +4,7 @@ title: The 2024 Riots of Merseyside
 description: Tracing the path from online activity to offline mobilisation
 img: assets/img/projects/riots_network_full.png
 importance: 3
-category: policy
+category: Online hate, extremism, and mobilisation
 related_publications: "vergani2026ukriots"
 
 ---
@@ -13,14 +13,7 @@ _On 29 July 2024 a knife attack at a Taylor Swift-themed dance class in [Southpo
 
 **[[Full Report (Tackling Hate Lab)]](https://tacklinghate.org/wp-content/uploads/2026/04/The-2024-UK-Riots_LowRes.pdf)** &nbsp; **[[Lab Insights]](https://tacklinghate.org/lab-insights/the-2024-uk-riots-tracing-the-path-from-online-activity-to-offline-mobilisation/)**
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The 2024 Riots of Merseyside</title>
-</head>
-<body>
-    <div class="post">
+<div class="post">
         <article>
             <div class="row">
                 <div class="col-md-6">
@@ -107,5 +100,3 @@ _On 29 July 2024 a knife attack at a Taylor Swift-themed dance class in [Southpo
   </ul>
 </div>
 
-</body>
-</html>

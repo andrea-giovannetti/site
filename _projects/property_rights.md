@@ -4,7 +4,7 @@ title: Takeovers in Drug Markets
 description: How criminal property rights suppress violence - a model and evidence from Merseyside, U.K.
 img: assets/img/projects/property1.jpg
 importance: 1
-category: research
+category: Organised crime, drug markets, and urban violence
 #related_publications: "rozzi2025"
 
 ---
@@ -17,14 +17,7 @@ _No institution grants Organized Criminal Groups (OCGs) the right to possess or 
 
 
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Organized Crime Group Takeovers in Drug Markets: A Model and Evidence from a Large UK Region </title>
-</head>
-<body>
-    <div class="post">
+<div class="post">
         <article>
             <div class="row">
                 <div class="col-md-6">
@@ -98,5 +91,3 @@ _No institution grants Organized Criminal Groups (OCGs) the right to possess or 
   </ul>
 </div>
 
-</body>
-</html>

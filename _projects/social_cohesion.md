@@ -4,7 +4,7 @@ title: A New Framework for Measuring Social Cohesion in Australia
 description: A network-based diagnostic for the durability, inclusivity and quality of Australian society
 img: assets/img/projects/cohesion_supernetwork.png
 importance: 1
-category: policy
+category: Measuring Social Cohesion beyond surveys
 related_publications: "vergani2026cohesion18, link2026cohesion17"
 
 ---
@@ -13,14 +13,7 @@ _Australia, like most western democracies, monitors social cohesion through annu
 
 **[[Discussion Paper 17 - Conceptual Fragmentation]](https://politicsir.cass.anu.edu.au/files/docs/2026/4/Resilient-Democracy---Discussion-Paper-17---Conceptual-fragmentation---For-web.pdf)** &nbsp; **[[Discussion Paper 18 - Towards a Shared Measurement Framework]](https://politicsir.cass.anu.edu.au/files/docs/2026/4/Resilient-Democracy---Discussion-Paper-18---social-cohesion-measurement---For-web.pdf)** &nbsp; **[[Substack Summary]](https://australiandemocraticresilience.substack.com/p/measuring-social-cohesion-in-australia)** &nbsp; **[[Validation against the Scanlon Index]]({{ '/projects/cohesion_validation/' | relative_url }})**
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A New Framework for Measuring Social Cohesion in Australia</title>
-</head>
-<body>
-    <div class="post">
+<div class="post">
         <article>
             <div class="row">
                 <div class="col-md-6">
@@ -101,5 +94,3 @@ _Australia, like most western democracies, monitors social cohesion through annu
   </ul>
 </div>
 
-</body>
-</html>

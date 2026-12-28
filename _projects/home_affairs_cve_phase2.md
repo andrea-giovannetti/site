@@ -4,7 +4,7 @@ title: Home Affairs - Countering Violent Extremism (Phase 2)
 description: Network dynamics of online hate in post-7 October Australia
 img: assets/img/projects/cve_network_post7oct.png
 importance: 4
-category: policy
+category: Online hate, extremism, and mobilisation
 related_publications: "giovannetti2025dro"
 
 ---
@@ -13,14 +13,7 @@ _This is Phase 2 of the [National Countering Violent Extremism Research Project]
 
 **[[Public Report: Unveiling Influence Flows in Online Anti-Jewish and Anti-Muslim Hate in Australia (Deakin DRO)]](https://tacklinghate.org/lab-insights/unveiling-influence-flows-in-online-anti-jewish-and-anti-muslim-hate-in-australia/)**
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Affairs - Countering Violent Extremism (Phase 2)</title>
-</head>
-<body>
-    <div class="post">
+<div class="post">
         <article>
             <div class="row">
                 <div class="col-md-6">
@@ -108,5 +101,3 @@ _This is Phase 2 of the [National Countering Violent Extremism Research Project]
   </ul>
 </div>
 
-</body>
-</html>

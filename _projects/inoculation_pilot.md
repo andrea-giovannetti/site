@@ -4,7 +4,7 @@ title: Inoculation vs Deplatforming
 description: Evaluating Policy Synergies Against Online Extremism - An Agent-Based Simulation and Cost-Benefit Analysis
 img: assets/img/projects/end_po_0_6.png
 importance: 2
-category: research
+category: Online hate, extremism, and mobilisation
 #related_publications: "vergani2025synergies"
 
 ---
@@ -14,14 +14,7 @@ In this work, we developed a cost-benefit methodology to assess the peculiar mer
 
 
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Evaluating Policy Synergies Against Online Extremism</title>
-</head>
-<body>
-    <div class="post">
+<div class="post">
         <article>
             <div class="row">
                 <div class="col-md-6">
@@ -95,5 +88,3 @@ In this work, we developed a cost-benefit methodology to assess the peculiar mer
   </ul>
 </div>
 
-</body>
-</html>

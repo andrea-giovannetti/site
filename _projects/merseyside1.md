@@ -3,7 +3,7 @@ layout: page
 title:  Gang Cooperation, Drugs and Violence in U.K.
 description: How Organized Crime Groups Interact - A Theory of Differential Cooperation
 img: assets/img/projects/coop_idx.jpg
-category: research
+category: Organised crime, drug markets, and urban violence
 related_publications: "campana2025structure, giovannetti2025theory"
 
 importance: 3
@@ -13,14 +13,7 @@ _Gang violence is a pressing emergency in urban realities across the western wor
 
 **[[Journal Article (Journal of Criminal Justice)]](https://www.sciencedirect.com/science/article/pii/S0047235224001971)** &nbsp; **[[Theory Paper (PDF)]](https://osf.io/v7gt6)**
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gang Cooperation, Drugs and Violence in U.K.</title>
-</head>
-<body>
-    <div class="post">
+<div class="post">
         <article>
             <div class="row">
                 <div class="col-md-6">
@@ -77,5 +70,3 @@ _Gang violence is a pressing emergency in urban realities across the western wor
   </ul>
 </div>
 
-</body>
-</html>

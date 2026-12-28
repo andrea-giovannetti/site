@@ -4,21 +4,14 @@ title: Validating a Network Measure of Social Cohesion
 description: A between-survey reading of cohesion, tested against the Scanlon Index
 img: assets/img/projects/cohesion_reciprocity.png
 importance: 2
-category: policy
+category: Measuring Social Cohesion beyond surveys
 ---
 
 _Australia takes its main reading of social cohesion once a year, from the Scanlon Foundation Research Institute's Mapping Social Cohesion survey. In the months between rounds, and in the weeks after a shock, that leaves governments without a comparable sense of whether people who disagree are still in conversation. With [Matteo Vergani](https://experts.deakin.edu.au/27631-Matteo-Vergani) (Deakin University and the [Tackling Hate Lab](https://tacklinghate.org/)) and [Rouven Link](https://scanloninstitute.org.au/) (Scanlon Foundation Research Institute and the Tackling Hate Lab), and with support from the Cabinet Office and Premier's Department of New South Wales, we ask whether a simple feature of public talk on X can fill that gap. When one account reacts to another, how often does the reaction come back? Across three domains of the Scanlon Index, and four survey windows from 2018 to 2025, the answer tracks the survey closely enough to be useful between waves._
 
 **[[Full report, 15 October 2026 (PDF)]]({{ '/assets/pdf/Social_Cohesion_Validation.pdf' | relative_url }})** &nbsp; **[[The measurement framework this study tests]]({{ '/projects/social_cohesion/' | relative_url }})**
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Validating a Network Measure of Social Cohesion</title>
-</head>
-<body>
-    <div class="post">
+<div class="post">
         <article>
             <div class="row">
                 <div class="col-md-6">
@@ -90,5 +83,3 @@ _Australia takes its main reading of social cohesion once a year, from the Scanl
   </ul>
 </div>
 
-</body>
-</html>
