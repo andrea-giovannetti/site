@@ -6,7 +6,7 @@ nav: true
 nav_order: 5
 ---
 
-I am currently open to supervising PhD students at **[ACU Peter Faber Business School](https://www.acu.edu.au)** and the **[Tackling Hate Lab](https://tacklinghate.org/)** at Deakin University.
+I am currently open to supervising PhD students at **[ACU Peter Faber Business School](https://www.acu.edu.au)** and the **[Tackling Hate Lab](https://tacklinghate.org/)**.
 
 Are you passionate about **policy-relevant research** and solving **real-world problems** for high-profile stakeholders?
 

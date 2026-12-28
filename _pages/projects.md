@@ -11,8 +11,6 @@ display_categories:
 horizontal: false
 ---
 
-Current projects, grouped by the question they address.
-
 <div class="projects">
 {%- if site.enable_project_categories and page.display_categories %}
   {%- for category in page.display_categories %}
